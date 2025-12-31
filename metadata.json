@@ -1,0 +1,7 @@
+{
+  "name": "Gemini API Explorer - v2",
+  "description": "A professional playground to test and integrate Google's Gemini models using the official SDK. Supports text and image inputs with streaming responses.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
